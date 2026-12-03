@@ -1,20 +1,20 @@
-# ⚡ SYSTEM INITIALIZED | RITIK KUMAR
+⚡ SYSTEM INITIALIZED | RITIK KUMAR
 
 \<h3 align="center">
-&#x20; AI ENGINEER IN PROGRESS | ANDROID DEVELOPER | PYTHON DEVELOPER
+   AI ENGINEER IN PROGRESS | ANDROID DEVELOPER | PYTHON DEVELOPER
 \</h3>
 
 \<p align="center">
-&#x20; \<b>Building Intelligent Systems. Engineering Innovative Solutions.\</b>
+   \<b>Building Intelligent Systems. Engineering Innovative Solutions.\</b>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning;Android+Application+Development;Generative+AI+%26+LLMs;Intelligent+Automation;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=AI+%26+Machine+Learning;Android+Application+Development;Generative+AI+%26+LLMs;Intelligent+Automation;Turning+Ideas+Into+Reality)" />
+   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning;Android+Application+Development;Generative+AI+%26+LLMs;Intelligent+Automation;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=AI+%26+Machine+Learning;Android+Application+Development;Generative+AI+%26+LLMs;Intelligent+Automation;Turning+Ideas+Into+Reality)" />
 \</p>
 
 ---
 
-## 👨‍💻 ABOUT ME
+👨‍💻 ABOUT ME
 
 ```python
 class RitikKumar:
@@ -58,33 +58,27 @@ print(me.introduce())
 
 ---
 
-## 🛠️ MY TECH ARSENAL
+🛠️ MY TECH ARSENAL
 
-### 💻 Programming Languages
+💻 Programming Languages
 
 \<p>   \<img src="[https://skillicons.dev/icons?i=python,java,kotlin,js](https://skillicons.dev/icons?i=python,java,kotlin,js)" /> \</p>
 
-### 📱 Android Development
+📱 Android Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=androidstudio,android,gradle,firebase](https://skillicons.dev/icons?i=androidstudio,android,gradle,firebase)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=androidstudio,android,gradle,firebase](https://skillicons.dev/icons?i=androidstudio,android,gradle,firebase)" /> \</p>
 
-### 🤖 AI & Machine Learning
+🤖 AI & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" /> \</p>
 
-### ⚙️ Tools & Platforms
+⚙️ Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,postman,sqlite](https://skillicons.dev/icons?i=git,github,vscode,linux,postman,sqlite)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,postman,sqlite](https://skillicons.dev/icons?i=git,github,vscode,linux,postman,sqlite)" /> \</p>
 
 ---
 
-## 🧠 TECHNICAL INTERESTS
+🧠 TECHNICAL INTERESTS
 
 | Domain                  | Technologies & Interests                |
 | ----------------------- | --------------------------------------- |
@@ -99,27 +93,27 @@ print(me.introduce())
 
 ---
 
-## 🚀 FLAGSHIP PROJECTS
+🚀 FLAGSHIP PROJECTS
 
-### 🤖 MYRA — Intelligent AI Voice Assistant
+🤖 MYRA — Intelligent AI Voice Assistant
 
 An Android-first AI assistant concept focused on intelligent voice interaction, contextual understanding and device automation.
 
 **Technology:** Kotlin, Jetpack Compose, Android APIs, AI Integration.
 
-### 📡 CELL-SCOPE — Cellular Network Intelligence
+📡 CELL-SCOPE — Cellular Network Intelligence
 
 An Android application concept exploring cellular information, signal monitoring, network visualization and cell analysis.
 
 **Technology:** Kotlin, Android Telephony APIs, Maps.
 
-### 🔐 DIGITAL SAFETY — Privacy & Security
+🔐 DIGITAL SAFETY — Privacy & Security
 
 A mobile security application concept focused on permission awareness, application security and digital privacy.
 
 ---
 
-## 🌟 OTHER PROJECTS
+🌟 OTHER PROJECTS
 
 Explore my repositories for projects involving:
 
@@ -132,7 +126,7 @@ Explore my repositories for projects involving:
 
 ---
 
-## 📊 GITHUB ANALYTICS
+📊 GITHUB ANALYTICS
 
 \<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Ritik2006kumar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Ritik2006kumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik2006kumar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik2006kumar\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
@@ -140,25 +134,25 @@ Explore my repositories for projects involving:
 
 ---
 
-## 🏆 GITHUB TROPHIES
+🏆 GITHUB TROPHIES
 
 \<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Ritik2006kumar&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Ritik2006kumar\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+🐍 CONTRIBUTION SNAKE
 
 \<p align="center">   \<img src="[https://raw.githubusercontent.com/Ritik2006kumar/Ritik2006kumar/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ritik2006kumar/Ritik2006kumar/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" /> \</p>
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
+📈 CONTRIBUTION ACTIVITY
 
 \<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ritik2006kumar&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ritik2006kumar\&theme=tokyo-night\&hide_border=true)" /> \</p>
 
 ---
 
-## 🌐 CONNECT WITH ME
+🌐 CONNECT WITH ME
 
 \<p align="center">   \<a href="[https://github.com/Ritik2006kumar](https://github.com/Ritik2006kumar)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/ritik-kumar-bb916b363/](https://www.linkedin.com/in/ritik-kumar-bb916b363/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
