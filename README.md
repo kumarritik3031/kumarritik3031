@@ -1,44 +1,36 @@
- 
-<!-- PROFILE HEADER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,50:123B66,100:00D4FF&height=220&section=header&text=RITIK%20KUMAR&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20ANDROID%20DEVELOPER%20%7C%20PYTHON%20DEVELOPER&descAlignY=60&descSize=15" width="100%" alt="Profile banner"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github.com/Ritik2006kumar.png" width="155" alt="Ritik Kumar avatar"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050014,30:190044,65:4B0082,100:00D9FF&text=RITIK%20KUMAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20ANDROID%20DEVELOPER%20%7C%20PYTHON%20DEVELOPER&descSize=16&descAlignY=58&animation=twinkling" width="100%"/>
 
-<h3 align="center">Building Intelligent Systems. Engineering Innovative Solutions.</h3>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=800&lines=Initializing+Ritik's+Digital+World...;Python+Developer+%F0%9F%90%8D;Developing+Android+Projects+with+Kotlin;Building+AI-Powered+Applications;Exploring+LLMs+and+AI+Agents;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+AI-Powered+Applications;Developing+Android+Projects+with+Kotlin;Exploring+LLMs+and+AI+Agents;Turning+Ideas+Into+Reality" alt="Typing animation"/>
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/Ritik2006kumar">
-    <img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ritik-kumar-bb916b363/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Ritik2006kumar&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=Ritik2006kumar&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
 
----
+<img src="https://img.shields.io/github/followers/Ritik2006kumar?style=for-the-badge&color=8A2BE2&logo=github&label=FOLLOWERS"/>
 
-<h2 align="center">01 · ABOUT ME</h2>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00FF99?style=for-the-badge"/>
 
-<p align="center">
-  <i>Curiosity drives innovation. Engineering turns ideas into reality.</i>
-</p>
+</div>
+
+<div align="center">
+
+⚡ SYSTEM INITIALIZED ⚡
+
+<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="350"/>
+
+</div>
+
+## 👨‍💻 About Me
 
 ```python
 class RitikKumar:
+
     def __init__(self):
         self.name = "Ritik Kumar"
         self.role = "AI Engineer in Progress"
         self.languages = ["Python", "Java", "Kotlin"]
-
         self.interests = [
             "Artificial Intelligence",
             "Machine Learning",
@@ -48,198 +40,194 @@ class RitikKumar:
             "Automation",
             "Cybersecurity"
         ]
-
         self.current_focus = [
             "Intelligent Applications",
             "AI-Powered Voice Assistants",
             "Modern Android Development"
         ]
-
         self.goal = "AI Engineer & Entrepreneur"
+
+    def introduce(self):
+        return "Turning Ideas Into Intelligent Solutions 🚀"
 
     def motto(self):
         return "Learn. Build. Innovate. Repeat."
 
-developer = RitikKumar()
+
+me = RitikKumar()
+print(me.introduce())
 ```
 
-- 🤖 Exploring Artificial Intelligence and Generative AI.
-- 🧠 Interested in LLMs, AI Agents and intelligent systems.
+- 🤖 Exploring AI, Machine Learning and Generative AI.
+- 🧠 Interested in LLMs, AI Agents, Chatbots and Recommendation Systems.
 - 📱 Developing native Android applications using Kotlin.
-- 🐍 Building Python-based applications and automation systems.
+- 🐍 Building Python-based intelligent applications and automation systems.
 - 🔐 Exploring application security and digital privacy.
-- 🚀 Turning innovative ideas into practical software projects.
+- 🎯 Always learning and building something new.
 
----
+## 🛠️ MY TECH ARSENAL
 
-<h2 align="center">02 · TECHNOLOGY ARSENAL</h2>
+<div align="center">
 
-<p align="center"><b>PROGRAMMING LANGUAGES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,js&theme=dark" alt="Programming languages"/>
-</p>
+**💻 Programming Languages**
 
-<p align="center"><b>ANDROID DEVELOPMENT</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,android,gradle,firebase&theme=dark" alt="Android technologies"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,js,c,cpp&theme=dark"/>
 
-<p align="center"><b>AI & MACHINE LEARNING</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" alt="AI technologies"/>
-</p>
+**📱 Android Development**
 
-<p align="center"><b>TOOLS & PLATFORMS</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,sqlite&theme=dark" alt="Development tools"/>
-</p>
+<img src="https://skillicons.dev/icons?i=androidstudio,android,gradle,firebase&theme=dark"/>
 
----
+**🤖 AI & Machine Learning**
 
-<h2 align="center">03 · TECHNICAL EXPERTISE</h2>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark"/>
 
-<table>
-  <tr>
-    <td width="35%"><b>Artificial Intelligence</b></td>
-    <td>Machine Learning, AI Applications</td>
-  </tr>
-  <tr>
-    <td><b>Generative AI</b></td>
-    <td>LLMs, Prompt Engineering</td>
-  </tr>
-  <tr>
-    <td><b>AI Systems</b></td>
-    <td>AI Agents, Chatbots, Virtual Assistants</td>
-  </tr>
-  <tr>
-    <td><b>Android Engineering</b></td>
-    <td>Kotlin, Jetpack Compose, Android SDK</td>
-  </tr>
-  <tr>
-    <td><b>Computer Vision</b></td>
-    <td>OpenCV, Face Detection</td>
-  </tr>
-  <tr>
-    <td><b>Automation & Security</b></td>
-    <td>Task Automation, Application Security, Digital Privacy</td>
-  </tr>
-</table>
+<br/>
 
----
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
-<h2 align="center">04 · FEATURED PROJECTS</h2>
+**⚙️ Tools & Platforms**
 
-<p align="center">
-  <i>Ideas, experiments and intelligent technology solutions under development.</i>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,sqlite&theme=dark"/>
+
+</div>
+
+## 🧠 TECHNICAL EXPERTISE
+
+| Domain | Technologies |
+|---|---|
+| Programming | Python, Java, Kotlin, JavaScript |
+| AI & ML | Machine Learning, Recommendation Systems |
+| Generative AI | LLMs, LangChain, Ollama, Prompt Engineering |
+| AI Systems | AI Agents, Chatbots, Virtual Assistants |
+| Android Engineering | Kotlin, Jetpack Compose, Android SDK |
+| Computer Vision | OpenCV, Face Detection |
+| Automation & Security | Task Automation, Application Security, Digital Privacy |
+| Tools | Git, GitHub, VS Code, Postman |
+
+## 🚀 FEATURED PROJECTS
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:10002B,50:4B0082,100:00D9FF&text=MAX%20%2F%20VOXPILOT&fontColor=FFFFFF&fontSize=35&animation=fadeIn" width="100%"/>
+
+### 🤖 MAX / VOXPILOT (MYRA AI)
+
+An Android-first AI voice assistant focused on voice interaction, contextual understanding and device automation.
+
+**Technology:** Kotlin · Jetpack Compose · Android APIs · AI Integration
+
+<a href="https://github.com/Ritik2006kumar/MAX">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🤖 MYRA AI</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/AI-VOICE%20ASSISTANT-2563EB?style=for-the-badge" alt="AI voice assistant"/>
-      </p>
-      An Android-first AI voice assistant concept focused on voice interaction, contextual understanding and device automation.
-      <p><b>Technology:</b></p>
-      Kotlin · Jetpack Compose · Android APIs · AI Integration
-    </td>
     <td width="50%" valign="top">
       <h3 align="center">📡 CELL-SCOPE</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/NETWORK-CELLULAR%20INTELLIGENCE-0891B2?style=for-the-badge" alt="Cellular intelligence"/>
-      </p>
       An Android application concept for cellular information, signal monitoring, network visualization and cell analysis.
-      <p><b>Technology:</b></p>
-      Kotlin · Android Telephony APIs · Maps
+      <p><b>Technology:</b> Kotlin · Android Telephony APIs · Maps</p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">🔐 DIGITAL SAFETY</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/SECURITY-DIGITAL%20PRIVACY-7C3AED?style=for-the-badge" alt="Digital security"/>
-      </p>
-      A mobile security application concept focused on permission awareness, application security, QR safety, link safety and digital privacy.
+      A mobile security application focused on permission awareness, application security, QR safety, link safety and digital privacy.
+      <p><b>Technology:</b> Kotlin · Android</p>
+      <a href="https://github.com/Ritik2006kumar/Digital_Safety">View repository</a>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Ritik2006kumar?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-  </a>
-</p>
+## 🌟 OTHER PROJECTS & EXPERIMENTS
 
----
+<div align="center">
 
-<h2 align="center">05 · OTHER PROJECTS & EXPERIMENTS</h2>
+<img src="https://img.shields.io/badge/Music%20Recommendation-ML-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Chatbot-LangChain-FF4B4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Face%20Detection-Computer%20Vision-00C853?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Desktop%20Assistant-Python-3776AB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Email%20Spam-Classification-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Voice%20Assistant-Chatbot-0891B2?style=for-the-badge"/>
 
-- 🧠 Machine Learning & Recommendation Systems
-- 👁️ Face Detection using Python and Streamlit
-- 🎙️ Desktop Voice Assistants
-- 💬 AI Chatbots using Ollama and LangChain
-- 🤖 Voice Assistant with Chatbot
-- 📧 Email Spam Classification
+</div>
 
----
+<div align="center">
 
-<h2 align="center">06 · GITHUB ANALYTICS</h2>
+<a href="https://github.com/Ritik2006kumar?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ritik2006kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9" width="49%" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik2006kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" width="49%" alt="Most used languages"/>
-</p>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ritik2006kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" width="75%" alt="GitHub streak"/>
-</p>
+## 📊 GITHUB ANALYTICS
 
----
+<div align="center">
 
-<h2 align="center">07 · CONTRIBUTION ACTIVITY</h2>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ritik2006kumar&theme=tokyonight"/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ritik2006kumar&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY" width="100%" alt="Contribution activity graph"/>
-</p>
+<br/><br/>
 
----
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ritik2006kumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<h2 align="center">08 · GITHUB TROPHIES</h2>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik2006kumar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ritik2006kumar&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub trophies"/>
-</p>
+<br/><br/>
 
----
+<img width="75%" src="https://streak-stats.demolab.com?user=Ritik2006kumar&theme=tokyonight&hide_border=true"/>
 
-<h2 align="center">09 · CONNECT WITH ME</h2>
+</div>
 
-<p align="center">
-  <i>Let's connect, learn and build something meaningful.</i>
-</p>
+## 🏆 GITHUB TROPHIES
 
-<p align="center">
-  <a href="https://github.com/Ritik2006kumar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ritik-kumar-bb916b363/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>⚡ THINK · BUILD · INNOVATE · REPEAT ⚡</b>
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=Ritik2006kumar&theme=discord&no-frame=true&no-bg=true&column=4&margin-w=10"/>
 
-<p align="center">
-  <i>Always Learning. Always Building. Always Exploring.</i>
-</p>
+</div>
 
-<p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
-</p>
+## 🐍 CONTRIBUTION SNAKE
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:123B66,100:090E1A&height=120&section=footer" width="100%" alt="Footer banner"/>
-</p>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+## 📈 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ritik2006kumar&bg_color=0D1117&color=00D9FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<i>Let's connect, learn and build something meaningful.</i>
+
+<br/><br/>
+
+<a href="https://github.com/Ritik2006kumar">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/ritik-kumar-bb916b363/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=700&lines=THINK+%E2%80%A2+BUILD+%E2%80%A2+INNOVATE+%E2%80%A2+REPEAT;KEEP+BUILDING+THE+FUTURE;NEVER+STOP+LEARNING+%F0%9F%9A%80"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:4B0082,100:050014&height=150&section=footer&animation=twinkling" width="100%"/>
+
+⭐ THANKS FOR VISITING MY PROFILE!
+
+Made with ❤️ by Ritik Kumar
+
+</div>
